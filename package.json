@@ -1,1 +1,12 @@
-{"name":"simulador-financiamento-imobiliario","version":"0.1.0","type":"module","license":"MIT","scripts":{"test":"node --test"},"exports":{".":"./src/simulador.js"}}
+{
+  "name": "simulador-financiamento-imobiliario",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./src/simulador.js"
+  }
+}
